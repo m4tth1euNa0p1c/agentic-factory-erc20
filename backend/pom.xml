@@ -63,7 +63,7 @@
 			<!-- keccak256 (D-02): the JDK only ships SHA3-256, which differs from Ethereum's keccak -->
 			<groupId>org.bouncycastle</groupId>
 			<artifactId>bcprov-jdk18on</artifactId>
-			<version>1.86</version>
+			<version>1.87</version>
 		</dependency>
 		<dependency>
 			<groupId>org.postgresql</groupId>
