@@ -22,7 +22,7 @@ volumes:
 services:
   besu:
     <<: *hardening
-    image: hyperledger/besu:26.11.0
+    image: hyperledger/besu:26.11.3
     command:
       - --genesis-file=/config/genesis.json
       - --node-private-key-file=/secrets/key
